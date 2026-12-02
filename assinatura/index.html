@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Assinatura de e-mail · KDC</title>
+<style>
+body{margin:0;background:#F4EFE9;font-family:Helvetica,Arial,sans-serif;color:#1F1D19}
+.wrap{max-width:640px;margin:0 auto;padding:48px 16px}
+h1{font-weight:300;font-size:22px;margin:0 0 8px}
+p.hint{font-size:14px;line-height:1.6;color:#4A433B;margin:0 0 24px}
+.card{background:#fff;border:1px solid #E3DAD0;padding:28px 24px;overflow-x:auto}
+button{margin-top:16px;font:inherit;font-size:13px;letter-spacing:.12em;text-transform:uppercase;background:#1F1D19;color:#F4EFE9;border:0;padding:14px 20px;cursor:pointer}
+#ok{font-size:13px;color:#4E5844;margin-left:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Assinatura de e-mail</h1>
+<p class="hint">Clique em “Copiar assinatura” e cole no campo de assinatura do seu e-mail (Zoho: Configurações → Correio → Assinaturas).</p>
+
+<div class="card" id="sig">
+<!-- ASSINATURA: início -->
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Helvetica,Arial,sans-serif;color:#1F1D19">
+<tr>
+<td style="padding:0 22px 0 0;vertical-align:middle;border-right:1px solid #CFC5B8">
+<a href="https://www.kdcmonde.com" style="text-decoration:none"><img src="https://www.kdcmonde.com/assets/email/kdc-logo.png" width="110" height="38" alt="KDC" style="display:block;border:0;width:110px;height:auto"></a>
+</td>
+<td style="padding:0 0 0 22px;vertical-align:middle;font-size:13px;line-height:20px">
+<div style="font-size:15px;line-height:22px;color:#1F1D19;letter-spacing:.02em">Karina Di Cunto</div>
+<div style="font-size:10px;line-height:18px;letter-spacing:.16em;text-transform:uppercase;color:#6E655B;padding-bottom:8px">Founder · Creative Production &amp; Living Scenography</div>
+<div style="color:#4A433B"><a href="tel:+33745232271" style="color:#4A433B;text-decoration:none">+33 7 45 23 22 71</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:hello@kdcmonde.com" style="color:#4A433B;text-decoration:none">hello@kdcmonde.com</a></div>
+<div><a href="https://www.kdcmonde.com" style="color:#4E5844;text-decoration:none">kdcmonde.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://instagram.com/kdcmonde" style="color:#4E5844;text-decoration:none">@kdcmonde</a></div>
+<div style="font-size:10px;line-height:18px;letter-spacing:.16em;text-transform:uppercase;color:#6E655B;padding-top:6px">Paris · São Paulo</div>
+</td>
+</tr>
+</table>
+<!-- ASSINATURA: fim -->
+</div>
+
+<button type="button" id="copy">Copiar assinatura</button><span id="ok"></span>
+</div>
+<script>
+document.getElementById('copy').onclick=async function(){
+ var el=document.getElementById('sig'),ok=document.getElementById('ok');
+ try{
+  await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([el.innerHTML],{type:'text/html'}),'text/plain':new Blob([el.innerText],{type:'text/plain'})})]);
+  ok.textContent='Copiada!';
+ }catch(e){
+  var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);
+  try{document.execCommand('copy');ok.textContent='Copiada!'}catch(e2){ok.textContent='Selecionada: use Ctrl/Cmd+C'}
+ }
+};
+</script>
+</body>
+</html>
