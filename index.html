@@ -190,7 +190,11 @@ work:'Ce que nous faisons',pause:'Mettre les diaporamas en pause',play:'Relancer
 var LOCALE={en:'en',pt:'pt-BR',fr:'fr'};
 var lang='en',paused=false,reduce=false;
 try{reduce=matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
-try{var s=localStorage.getItem('kdc-lang');if(COPY[s])lang=s;else{var n=(navigator.language||'en').slice(0,2);if(COPY[n])lang=n}}catch(e){}
+var saved=null;try{saved=localStorage.getItem('kdc-lang')}catch(e){}
+var PT_C=['BR','PT','AO','MZ','CV','GW','ST','TL'],FR_C=['FR','BE','LU','MC','CH','SN','CI','CM','MA','TN','DZ','CD','MG','HT','RE','GP','MQ','GF','NC','PF','YT','PM','BL','MF','WF'];
+function byCountry(c){return PT_C.indexOf(c)>-1?'pt':FR_C.indexOf(c)>-1?'fr':null}
+function byBrowser(){var n=(navigator.language||'en').slice(0,2);return COPY[n]?n:'en'}
+if(COPY[saved])lang=saved;else lang=byBrowser();
 paused=reduce;
 
 // cards
@@ -242,6 +246,12 @@ addEventListener('scroll',function(){
  if(on!==bar.classList.contains('on')){bar.classList.toggle('on',on);bar.setAttribute('aria-hidden',!on);render()}
 },{passive:true});
 render();
+if(!COPY[saved]){
+ var applyGeo=function(c){var g=byCountry(c);if(g&&g!==lang){lang=g;render()}};
+ var cached=null;try{cached=sessionStorage.getItem('kdc-country')}catch(e){}
+ if(cached!==null)applyGeo(cached);
+ else fetch('/api/geo',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){var c=j&&j.country||'';try{sessionStorage.setItem('kdc-country',c)}catch(e){}applyGeo(c)}).catch(function(){});
+}
 </script>
 </body>
 </html>
