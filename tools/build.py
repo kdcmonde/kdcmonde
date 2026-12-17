@@ -24,12 +24,17 @@ def langs_nav(cur, label):
     return f'<nav class="langs" aria-label="{esc(label)}">' + ''.join(links) + '</nav>'
 
 
-def cards(t, sets):
+def cards(t, sets, credits):
     out = []
     for i, (set_, (title, text)) in enumerate(zip(sets, t['cars'])):
         imgs = ''.join(
-            f'<img src="/assets/work/{n}.jpg" alt="" decoding="async"' + (' class="on"' if j == 0 else ' loading="lazy"') + '>'
+            f'<img src="/assets/work/{n}.jpg" alt="" decoding="async"'
+            + (f' data-credit="{esc(t["creditWith"] + " " + credits[n])}"' if n in credits else '')
+            + (' class="on"' if j == 0 else ' loading="lazy"') + '>'
             for j, n in enumerate(set_))
+        first = credits.get(set_[0])
+        cap = esc(t['creditWith'] + ' ' + first) if first else ''
+        imgs += f'<p class="credit"{"" if first else " hidden"}>{cap}</p>'
         out.append(
             f'<article class="card"><div class="slides">{imgs}</div>'
             f'<div><div class="hd"><h3>{esc(title)}</h3><span class="n" aria-hidden="true">0{i + 1}</span></div>'
@@ -37,9 +42,9 @@ def cards(t, sets):
     return '\n'.join(out)
 
 
-def render(tpl, css, t, sets, lang, canonical):
+def render(tpl, css, t, sets, credits, lang, canonical):
     values = {k: esc(v) for k, v in t.items() if isinstance(v, str)}
-    values.update(css=css, canonical=canonical, cards=cards(t, sets),
+    values.update(css=css, canonical=canonical, cards=cards(t, sets, credits),
                   langs=langs_nav(lang, t['langNav']), langsBar=langs_nav(lang, t['langNav']))
     page = re.sub(r'\{\{(\w+)\}\}', lambda m: values[m.group(1)], tpl)
     assert '{{' not in page
@@ -57,7 +62,7 @@ def main():
         full = os.path.join(ROOT, path)
         os.makedirs(os.path.dirname(full), exist_ok=True)
         with open(full, 'w', encoding='utf-8') as f:
-            f.write(render(tpl, css, data[lang], sets, lang, canonical))
+            f.write(render(tpl, css, data[lang], sets, data.get('_credits', {}), lang, canonical))
         print('wrote', path)
 
 

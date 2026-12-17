@@ -35,7 +35,8 @@
   "ogLocale": "en_US",
   "desc": "Independent creative studio in Paris: event production, living scenography and creative collaborations.",
   "heroAlt": "Purple flowers seen through fluted glass",
-  "langNav": "Language"
+  "langNav": "Language",
+  "creditWith": "with"
  },
  "pt": {
   "navAbout": "SOBRE",
@@ -73,7 +74,8 @@
   "ogLocale": "pt_BR",
   "desc": "Estúdio criativo independente em Paris: produção de eventos, cenografia viva e colaborações criativas.",
   "heroAlt": "Flores roxas vistas através de vidro canelado",
-  "langNav": "Idioma"
+  "langNav": "Idioma",
+  "creditWith": "com"
  },
  "fr": {
   "navAbout": "À PROPOS",
@@ -111,7 +113,8 @@
   "ogLocale": "fr_FR",
   "desc": "Studio créatif indépendant à Paris : production d’événements, scénographie vivante et collaborations créatives.",
   "heroAlt": "Fleurs violettes vues à travers un verre cannelé",
-  "langNav": "Langue"
+  "langNav": "Langue",
+  "creditWith": "avec"
  },
  "_sets": [
   [
@@ -145,5 +148,18 @@
    "4-5",
    "4-6"
   ]
- ]
+ ],
+ "_credits": {
+  "1-1": "Malkani Design",
+  "1-2": "Malkani Design",
+  "1-5": "Kari Art Design",
+  "2-2": "Kari Art Design",
+  "2-5": "Hibiscus Events",
+  "2-6": "La Maison Dautel",
+  "3-7": "Be One Paris",
+  "4-1": "Malkani Design",
+  "4-2": "Malkani Design",
+  "4-3": "Hibiscus Events",
+  "4-5": "Kari Art Design"
+ }
 }

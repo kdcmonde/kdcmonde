@@ -110,7 +110,7 @@ pauseBtn.onclick=function(){paused=!paused;syncPause()};
 syncPause();
 
 document.querySelectorAll('.card').forEach(function(c){
- var st={idx:0,visible:true,hover:false,imgs:c.querySelectorAll('.slides img')};
+ var st={idx:0,visible:true,hover:false,imgs:c.querySelectorAll('.slides img'),cap:c.querySelector('.credit')};
  c.addEventListener('mouseenter',function(){st.hover=true});
  c.addEventListener('mouseleave',function(){st.hover=false});
  if('IntersectionObserver' in window)new IntersectionObserver(function(es){es.forEach(function(e){st.visible=e.isIntersecting})},{threshold:.15}).observe(c);
@@ -118,6 +118,7 @@ document.querySelectorAll('.card').forEach(function(c){
  (function tick(){
   if(!paused&&st.visible&&!st.hover&&!document.hidden){
    st.imgs[st.idx].classList.remove('on');st.idx=(st.idx+1)%st.imgs.length;st.imgs[st.idx].classList.add('on');
+   var cr=st.imgs[st.idx].getAttribute('data-credit');if(cr)st.cap.textContent=cr;st.cap.hidden=!cr;
   }
   setTimeout(tick,2400+Math.random()*1500);
  })();
