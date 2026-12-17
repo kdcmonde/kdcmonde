@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="{{htmlLang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KDC · Creative Production &amp; Living Scenography</title>
+<meta name="description" content="{{desc}}">
+<link rel="canonical" href="{{canonical}}">
+<link rel="alternate" hreflang="pt" href="https://www.kdcmonde.com/pt/">
+<link rel="alternate" hreflang="en" href="https://www.kdcmonde.com/en/">
+<link rel="alternate" hreflang="fr" href="https://www.kdcmonde.com/fr/">
+<link rel="alternate" hreflang="x-default" href="https://www.kdcmonde.com/">
+<meta property="og:title" content="KDC · Creative Production &amp; Living Scenography">
+<meta property="og:description" content="{{desc}}">
+<meta property="og:locale" content="{{ogLocale}}">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:image" content="https://www.kdcmonde.com/assets/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+{{css}}
+</head>
+<body>
+<div class="bar" id="bar" aria-hidden="true">
+<a href="#top" tabindex="-1" aria-label="KDC" style="display:flex;align-items:center;min-height:44px"><img src="/assets/logo-small.svg" alt="KDC" style="width:64px;height:auto"></a>
+<div class="r">
+<nav aria-label="Sticky">
+<a href="#about" tabindex="-1" class="t-label link">{{navAbout}}</a>
+<a href="#work" tabindex="-1" class="t-label link">{{navWork}}</a>
+<a href="#contact" tabindex="-1" class="t-label link">{{navContact}}</a>
+</nav>
+{{langsBar}}
+</div>
+</div>
+
+<header id="top" class="hero">
+<div class="panel">
+<div class="toprow"><nav aria-label="Main">
+<a href="#about" class="t-label link">{{navAbout}}</a>
+<a href="#work" class="t-label link">{{navWork}}</a>
+<a href="#contact" class="t-label link">{{navContact}}</a>
+</nav></div>
+<div class="mid"><h1><img src="/assets/logo-hero.svg" alt="KDC, Creative Production &amp; Living Scenography, Paris and São Paulo" style="width:264px;max-width:100%;height:auto"></h1></div>
+{{langs}}
+</div>
+<div class="photo">
+<img src="/assets/hero.jpg" alt="{{heroAlt}}" fetchpriority="high">
+<div class="scrim" aria-hidden="true"></div>
+<div class="tag"><figure class="quote" lang="fr"><blockquote class="t-display">«&nbsp;Il y a des fleurs partout pour qui veut bien les&nbsp;voir.&nbsp;»</blockquote><figcaption class="t-label">Henri Matisse</figcaption></figure></div>
+</div>
+<div class="tag-m"><figure class="quote" lang="fr"><blockquote class="t-display">«&nbsp;Il y a des fleurs partout pour qui veut bien les&nbsp;voir.&nbsp;»</blockquote><figcaption class="t-label">Henri Matisse</figcaption></figure></div>
+</header>
+
+<section id="about" class="wrap">
+<h2 class="t-label">{{aboutLabel}}</h2>
+<p class="t-lead">{{about}}</p>
+</section>
+
+<div id="work" class="wrap workhead">
+<h2 class="t-display">{{work}}</h2>
+<button type="button" id="pause" aria-pressed="false" aria-label="{{pause}}" data-pause="{{pause}}" data-play="{{play}}">
+<svg class="play" aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M3.5 2l8 5-8 5z"/></svg>
+<svg class="pa" aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M4.5 2.5v9M9.5 2.5v9"/></svg>
+</button>
+</div>
+
+<section id="cards" class="wrap work" aria-label="{{work}}">
+{{cards}}
+</section>
+
+<section id="contact">
+<div class="wrap contact">
+<div class="who">
+<img src="/assets/karina.jpg" alt="Karina Di Cunto" loading="lazy">
+<div><h2 class="t-label">{{behind}}</h2><p class="t-body">{{bio}}</p></div>
+</div>
+<div class="cta">
+<h2 class="t-label" style="color:#6E655B">{{contactLabel}}</h2>
+<p class="t-display">{{contactTitle}}</p>
+<p class="t-body">{{contactText}}</p>
+<div class="rows">
+<a href="mailto:hello@kdcmonde.com" class="row link"><span class="t-body">hello@kdcmonde.com</span><span class="t-label">E-mail</span></a>
+<a href="https://instagram.com/kdcmonde" target="_blank" rel="noopener" class="row link"><span class="t-body">@kdcmonde</span><span class="t-label">Instagram</span></a>
+<a href="tel:+33745232271" class="row link"><span class="t-body">+33 7 45 23 22 71</span><span class="t-label">Tel</span></a>
+</div>
+<p class="t-label">Paris · São Paulo</p>
+</div>
+</div>
+</section>
+
+<footer><div class="wrap">
+<a href="#top" aria-label="KDC"><img src="/assets/logo-footer.svg" alt="KDC" style="width:96px;height:auto"></a>
+<p class="t-label">Creative Production &amp; Living Scenography · © 2026</p>
+</div></footer>
+
+<script>
+(function(){
+// Manual language choice: saved in a cookie that the server-side middleware reads on the root URL.
+document.querySelectorAll('[data-setlang]').forEach(function(a){
+ a.addEventListener('click',function(){
+  document.cookie='kdc-lang='+a.getAttribute('data-setlang')+'; Path=/; Max-Age=31536000; SameSite=Lax'+(location.protocol==='https:'?'; Secure':'');
+ });
+});
+
+var reduce=false;try{reduce=matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+var paused=reduce;
+var pauseBtn=document.getElementById('pause');
+function syncPause(){pauseBtn.setAttribute('aria-pressed',paused);pauseBtn.setAttribute('aria-label',paused?pauseBtn.dataset.play:pauseBtn.dataset.pause)}
+pauseBtn.onclick=function(){paused=!paused;syncPause()};
+syncPause();
+
+document.querySelectorAll('.card').forEach(function(c){
+ var st={idx:0,visible:true,hover:false,imgs:c.querySelectorAll('.slides img')};
+ c.addEventListener('mouseenter',function(){st.hover=true});
+ c.addEventListener('mouseleave',function(){st.hover=false});
+ if('IntersectionObserver' in window)new IntersectionObserver(function(es){es.forEach(function(e){st.visible=e.isIntersecting})},{threshold:.15}).observe(c);
+ if(reduce||st.imgs.length<2)return;
+ (function tick(){
+  if(!paused&&st.visible&&!st.hover&&!document.hidden){
+   st.imgs[st.idx].classList.remove('on');st.idx=(st.idx+1)%st.imgs.length;st.imgs[st.idx].classList.add('on');
+  }
+  setTimeout(tick,2400+Math.random()*1500);
+ })();
+});
+
+var bar=document.getElementById('bar');
+function syncBar(){var t=bar.classList.contains('on')?0:-1;bar.querySelectorAll('a,button').forEach(function(e){e.tabIndex=t})}
+addEventListener('scroll',function(){
+ var on=(scrollY||0)>640;
+ if(on!==bar.classList.contains('on')){bar.classList.toggle('on',on);bar.setAttribute('aria-hidden',!on);syncBar()}
+},{passive:true});
+syncBar();
+})();
+</script>
+</body>
+</html>

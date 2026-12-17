@@ -5,8 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KDC · Creative Production &amp; Living Scenography</title>
 <meta name="description" content="Independent creative studio in Paris: event production, living scenography and creative collaborations.">
+<link rel="canonical" href="https://www.kdcmonde.com/">
+<link rel="alternate" hreflang="pt" href="https://www.kdcmonde.com/pt/">
+<link rel="alternate" hreflang="en" href="https://www.kdcmonde.com/en/">
+<link rel="alternate" hreflang="fr" href="https://www.kdcmonde.com/fr/">
+<link rel="alternate" hreflang="x-default" href="https://www.kdcmonde.com/">
 <meta property="og:title" content="KDC · Creative Production &amp; Living Scenography">
-<meta property="og:image" content="/assets/hero.jpg">
+<meta property="og:description" content="Independent creative studio in Paris: event production, living scenography and creative collaborations.">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://www.kdcmonde.com/">
+<meta property="og:image" content="https://www.kdcmonde.com/assets/hero.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
@@ -27,8 +35,8 @@ img{display:block}
 .bar nav{display:flex;gap:0 24px}.bar nav a,.panel nav a{padding:16px 0}
 .bar .r{display:flex;align-items:center;gap:32px}
 .langs{display:flex;gap:8px}
-.langs button{background:none;border:0;padding:0 4px;min-width:32px;min-height:44px;cursor:pointer;color:#6E655B;text-underline-offset:6px}
-.langs button[aria-pressed=true]{color:#1F1D19;text-decoration:underline}
+.langs a{display:inline-flex;align-items:center;justify-content:center;padding:0 4px;min-width:32px;min-height:44px;color:#6E655B;text-decoration:none;text-underline-offset:6px}.langs a:hover{color:#1F1D19}
+.langs a[aria-current=page]{color:#1F1D19;text-decoration:underline}
 .hero{display:flex;flex-wrap:wrap;min-height:760px}
 .panel{flex:0 0 clamp(360px,30vw,460px);background:#FBF8F4;padding:24px 48px 48px;display:flex;flex-direction:column;gap:48px;min-height:520px}
 .panel nav{display:flex;gap:0 32px}
@@ -96,29 +104,29 @@ a:focus-visible,button:focus-visible{outline:2px solid #4E5844;outline-offset:3p
 </head>
 <body>
 <div class="bar" id="bar" aria-hidden="true">
-<a href="#top" tabindex="-1" aria-label="KDC" style="display:flex;align-items:center;min-height:44px"><img src="assets/logo-small.svg" alt="KDC" style="width:64px;height:auto"></a>
+<a href="#top" tabindex="-1" aria-label="KDC" style="display:flex;align-items:center;min-height:44px"><img src="/assets/logo-small.svg" alt="KDC" style="width:64px;height:auto"></a>
 <div class="r">
 <nav aria-label="Sticky">
-<a href="#about" tabindex="-1" class="t-label link" data-t="navAbout"></a>
-<a href="#work" tabindex="-1" class="t-label link" data-t="navWork"></a>
-<a href="#contact" tabindex="-1" class="t-label link" data-t="navContact"></a>
+<a href="#about" tabindex="-1" class="t-label link">ABOUT</a>
+<a href="#work" tabindex="-1" class="t-label link">WORK</a>
+<a href="#contact" tabindex="-1" class="t-label link">CONTACT</a>
 </nav>
-<div class="langs" data-langs></div>
+<nav class="langs" aria-label="Language"><a href="/pt/" hreflang="pt" lang="pt" data-setlang="pt" class="t-label">PT</a><a href="/fr/" hreflang="fr" lang="fr" data-setlang="fr" class="t-label">FR</a><a href="/en/" hreflang="en" lang="en" data-setlang="en" class="t-label" aria-current="page">EN</a></nav>
 </div>
 </div>
 
 <header id="top" class="hero">
 <div class="panel">
 <div class="toprow"><nav aria-label="Main">
-<a href="#about" class="t-label link" data-t="navAbout"></a>
-<a href="#work" class="t-label link" data-t="navWork"></a>
-<a href="#contact" class="t-label link" data-t="navContact"></a>
+<a href="#about" class="t-label link">ABOUT</a>
+<a href="#work" class="t-label link">WORK</a>
+<a href="#contact" class="t-label link">CONTACT</a>
 </nav></div>
-<div class="mid"><h1><img src="assets/logo-hero.svg" alt="KDC, Creative Production &amp; Living Scenography, Paris and São Paulo" style="width:264px;max-width:100%;height:auto"></h1></div>
-<div class="langs" data-langs></div>
+<div class="mid"><h1><img src="/assets/logo-hero.svg" alt="KDC, Creative Production &amp; Living Scenography, Paris and São Paulo" style="width:264px;max-width:100%;height:auto"></h1></div>
+<nav class="langs" aria-label="Language"><a href="/pt/" hreflang="pt" lang="pt" data-setlang="pt" class="t-label">PT</a><a href="/fr/" hreflang="fr" lang="fr" data-setlang="fr" class="t-label">FR</a><a href="/en/" hreflang="en" lang="en" data-setlang="en" class="t-label" aria-current="page">EN</a></nav>
 </div>
 <div class="photo">
-<img src="assets/hero.jpg" alt="Purple flowers seen through fluted glass" fetchpriority="high">
+<img src="/assets/hero.jpg" alt="Purple flowers seen through fluted glass" fetchpriority="high">
 <div class="scrim" aria-hidden="true"></div>
 <div class="tag"><figure class="quote" lang="fr"><blockquote class="t-display">«&nbsp;Il y a des fleurs partout pour qui veut bien les&nbsp;voir.&nbsp;»</blockquote><figcaption class="t-label">Henri Matisse</figcaption></figure></div>
 </div>
@@ -126,30 +134,35 @@ a:focus-visible,button:focus-visible{outline:2px solid #4E5844;outline-offset:3p
 </header>
 
 <section id="about" class="wrap">
-<h2 class="t-label" data-t="aboutLabel"></h2>
-<p class="t-lead" data-t="about"></p>
+<h2 class="t-label">ABOUT</h2>
+<p class="t-lead">An independent creative studio based in Paris, drawn to projects that challenge, provoke thought and linger in memory.</p>
 </section>
 
 <div id="work" class="wrap workhead">
-<h2 class="t-display" data-t="work"></h2>
-<button type="button" id="pause" aria-pressed="false">
+<h2 class="t-display">What we do</h2>
+<button type="button" id="pause" aria-pressed="false" aria-label="Pause slideshows" data-pause="Pause slideshows" data-play="Play slideshows">
 <svg class="play" aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M3.5 2l8 5-8 5z"/></svg>
 <svg class="pa" aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M4.5 2.5v9M9.5 2.5v9"/></svg>
 </button>
 </div>
 
-<section id="cards" class="wrap work" data-t-aria="work"></section>
+<section id="cards" class="wrap work" aria-label="What we do">
+<article class="card"><div class="slides"><img src="/assets/work/1-1.jpg" alt="" decoding="async" class="on"><img src="/assets/work/1-2.jpg" alt="" decoding="async" loading="lazy"><img src="/assets/work/1-3.jpg" alt="" decoding="async" loading="lazy"><img src="/assets/work/1-9.jpg" alt="" decoding="async" loading="lazy"><img src="/assets/work/1-5.jpg" alt="" decoding="async" loading="lazy"></div><div><div class="hd"><h3>EVENT PRODUCTION</h3><span class="n" aria-hidden="true">01</span></div><p class="t-body">Venue sourcing &amp; scouting and end-to-end event management for brand projects, launches, experiences and celebrations.</p></div></article>
+<article class="card"><div class="slides"><img src="/assets/work/2-1.jpg" alt="" decoding="async" class="on"><img src="/assets/work/2-2.jpg" alt="" decoding="async" loading="lazy"><img src="/assets/work/2-3.jpg" alt="" decoding="async" loading="lazy"><img src="/assets/work/2-4.jpg" alt="" decoding="async" loading="lazy"><img src="/assets/work/2-5.jpg" alt="" decoding="async" loading="lazy"><img src="/assets/work/2-6.jpg" alt="" decoding="async" loading="lazy"><img src="/assets/work/2-7.jpg" alt="" decoding="async" loading="lazy"></div><div><div class="hd"><h3>LIVING SCENOGRAPHY</h3><span class="n" aria-hidden="true">02</span></div><p class="t-body">Plants and flowers, in every form, are our signature. Keeping nature ever present makes us reflect on the world we live in, and remember that life’s beauty lies in the simplest things.</p></div></article>
+<article class="card"><div class="slides"><img src="/assets/work/3-1.jpg" alt="" decoding="async" class="on"><img src="/assets/work/3-2.jpg" alt="" decoding="async" loading="lazy"><img src="/assets/work/3-7.jpg" alt="" decoding="async" loading="lazy"><img src="/assets/work/3-4.jpg" alt="" decoding="async" loading="lazy"><img src="/assets/work/3-6.jpg" alt="" decoding="async" loading="lazy"></div><div><div class="hd"><h3>CREATIVE COLLABORATIONS</h3><span class="n" aria-hidden="true">03</span></div><p class="t-body">Projects that grow from many hands, with brands, artists and designers, where fashion, art, beauty and lifestyle meet, always rooted in nature.</p></div></article>
+<article class="card"><div class="slides"><img src="/assets/work/4-1.jpg" alt="" decoding="async" class="on"><img src="/assets/work/4-2.jpg" alt="" decoding="async" loading="lazy"><img src="/assets/work/4-3.jpg" alt="" decoding="async" loading="lazy"><img src="/assets/work/4-7.jpg" alt="" decoding="async" loading="lazy"><img src="/assets/work/4-5.jpg" alt="" decoding="async" loading="lazy"><img src="/assets/work/4-6.jpg" alt="" decoding="async" loading="lazy"></div><div><div class="hd"><h3>JOURNEY</h3><span class="n" aria-hidden="true">04</span></div><p class="t-body">Projects created in collaboration with studios, brands and artists. Each one planted a seed of what KDC is today.</p></div></article>
+</section>
 
 <section id="contact">
 <div class="wrap contact">
 <div class="who">
-<img src="assets/karina.jpg" alt="Karina Di Cunto" loading="lazy">
-<div><h2 class="t-label" data-t="behind"></h2><p class="t-body" data-t="bio"></p></div>
+<img src="/assets/karina.jpg" alt="Karina Di Cunto" loading="lazy">
+<div><h2 class="t-label">Behind KDC, Karina Di Cunto</h2><p class="t-body">I’ve always been driven by the senses. Images, sounds, sets. After years in TV and working with brands like Red Bull, I found in flowers what an image alone can’t give: scent, texture, life. Today, that’s what I want people to feel too.</p></div>
 </div>
 <div class="cta">
-<h2 class="t-label" style="color:#6E655B" data-t="contactLabel"></h2>
-<p class="t-display" data-t="contactTitle"></p>
-<p class="t-body" data-t="contactText"></p>
+<h2 class="t-label" style="color:#6E655B">CONTACT</h2>
+<p class="t-display">Tell me what you imagine.</p>
+<p class="t-body">Available for projects, commissions and creative collaborations.</p>
 <div class="rows">
 <a href="mailto:hello@kdcmonde.com" class="row link"><span class="t-body">hello@kdcmonde.com</span><span class="t-label">E-mail</span></a>
 <a href="https://instagram.com/kdcmonde" target="_blank" rel="noopener" class="row link"><span class="t-body">@kdcmonde</span><span class="t-label">Instagram</span></a>
@@ -161,56 +174,32 @@ a:focus-visible,button:focus-visible{outline:2px solid #4E5844;outline-offset:3p
 </section>
 
 <footer><div class="wrap">
-<a href="#top" aria-label="KDC"><img src="assets/logo-footer.svg" alt="KDC" style="width:96px;height:auto"></a>
+<a href="#top" aria-label="KDC"><img src="/assets/logo-footer.svg" alt="KDC" style="width:96px;height:auto"></a>
 <p class="t-label">Creative Production &amp; Living Scenography · © 2026</p>
 </div></footer>
 
 <script>
-var SETS=[["1-1","1-2","1-3","1-9","1-5"],["2-1","2-2","2-3","2-4","2-5","2-6","2-7"],["3-1","3-2","3-7","3-4","3-6"],["4-1","4-2","4-3","4-7","4-5","4-6"]];
-var COPY={
-en:{navAbout:'ABOUT',navWork:'WORK',navContact:'CONTACT',aboutLabel:'ABOUT',
-about:'An independent creative studio based in Paris, drawn to projects that challenge, provoke thought and linger in memory.',
-cars:[['EVENT PRODUCTION','Venue sourcing & scouting and end-to-end event management for brand projects, launches, experiences and celebrations.'],['LIVING SCENOGRAPHY','Plants and flowers, in every form, are our signature. Keeping nature ever present makes us reflect on the world we live in, and remember that life’s beauty lies in the simplest things.'],['CREATIVE COLLABORATIONS','Projects that grow from many hands, with brands, artists and designers, where fashion, art, beauty and lifestyle meet, always rooted in nature.'],['JOURNEY','Projects created in collaboration with studios, brands and artists. Each one planted a seed of what KDC is today.']],
-behind:'Behind KDC, Karina Di Cunto',bio:'I’ve always been driven by the senses. Images, sounds, sets. After years in TV and working with brands like Red Bull, I found in flowers what an image alone can’t give: scent, texture, life. Today, that’s what I want people to feel too.',
-contactLabel:'CONTACT',contactTitle:'Tell me what you imagine.',contactText:'Available for projects, commissions and creative collaborations.',
-work:'What we do',pause:'Pause slideshows',play:'Play slideshows'},
-pt:{navAbout:'SOBRE',navWork:'TRABALHOS',navContact:'CONTATO',aboutLabel:'SOBRE',
-about:'Estúdio criativo independente baseado em Paris, em busca de projetos que desafiam, fazem pensar e ficam na memória.',
-cars:[['PRODUÇÃO DE EVENTOS','Scouting de locações e produção executiva de ponta a ponta para projetos de marca, lançamentos, experiências e celebrações.'],['CENOGRAFIA VIVA','Plantas e flores, em todas as suas formas, são a nossa assinatura. Ter a natureza sempre presente nos faz refletir sobre o mundo em que vivemos e lembrar que a beleza da vida está nas coisas mais simples.'],['COLABORAÇÕES CRIATIVAS','Projetos que crescem a várias mãos, com marcas, artistas e designers, no encontro entre moda, arte, beleza e lifestyle, sempre com raízes na natureza.'],['PERCURSO','Projetos criados em colaboração com estúdios, marcas e artistas. Cada um plantou uma semente do que a KDC é hoje.']],
-behind:'Por trás da KDC, Karina Di Cunto',bio:'Sempre fui movida pelos sentidos. Imagens, sons, cenários. Depois de anos na TV e trabalhando com marcas como a Red Bull, descobri nas flores o que uma imagem sozinha não dá: cheiro, textura, vida. Hoje, é isso que quero fazer as pessoas sentirem também.',
-contactLabel:'CONTATO',contactTitle:'Me conta o que você imagina.',contactText:'Disponível para projetos, encomendas e colaborações criativas.',
-work:'O que fazemos',pause:'Pausar as fotos',play:'Retomar as fotos'},
-fr:{navAbout:'À PROPOS',navWork:'PROJETS',navContact:'CONTACT',aboutLabel:'À PROPOS',
-about:'Studio créatif indépendant basé à Paris, en quête de projets qui bousculent, font réfléchir et marquent les mémoires.',
-cars:[['PRODUCTION D’ÉVÉNEMENTS','Recherche de lieux et production exécutive de A à Z pour projets de marque, lancements, expériences et célébrations.'],['SCÉNOGRAPHIE VIVANTE','Plantes et fleurs, sous toutes leurs formes, sont notre signature. Garder la nature toujours présente nous invite à repenser le monde qui nous entoure, et à nous souvenir que la beauté de la vie réside dans les choses les plus simples.'],['COLLABORATIONS CRÉATIVES','Des projets qui poussent à plusieurs mains, avec des marques, des artistes et des designers, à la croisée de la mode, de l’art, de la beauté et du lifestyle, toujours enracinés dans la nature.'],['PARCOURS','Des projets créés en collaboration avec des studios, des marques et des artistes. Chacun a semé une graine de ce qu’est KDC aujourd’hui.']],
-behind:'Derrière KDC, Karina Di Cunto',bio:'J’ai toujours été guidée par les sens. Les images, les sons, les décors. Après des années à la télévision et aux côtés de marques comme Red Bull, j’ai découvert dans les fleurs ce qu’une image seule ne peut offrir : le parfum, la texture, la vie. Aujourd’hui, c’est ce que je veux faire ressentir à mon tour.',
-contactLabel:'CONTACT',contactTitle:'Racontez-moi ce que vous imaginez.',contactText:'Disponible pour des projets, des commandes et des collaborations créatives.',
-work:'Ce que nous faisons',pause:'Mettre les diaporamas en pause',play:'Relancer les diaporamas'}
-};
-var LOCALE={en:'en',pt:'pt-BR',fr:'fr'};
-var lang='en',paused=false,reduce=false;
-try{reduce=matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
-var saved=null;try{saved=localStorage.getItem('kdc-lang')}catch(e){}
-var PT_C=['BR','PT','AO','MZ','CV','GW','ST','TL'],FR_C=['FR','BE','LU','MC','CH','SN','CI','CM','MA','TN','DZ','CD','MG','HT','RE','GP','MQ','GF','NC','PF','YT','PM','BL','MF','WF'];
-function byCountry(c){return PT_C.indexOf(c)>-1?'pt':FR_C.indexOf(c)>-1?'fr':null}
-function byBrowser(){var n=(navigator.language||'en').slice(0,2);return COPY[n]?n:'en'}
-if(COPY[saved])lang=saved;else lang=byBrowser();
-paused=reduce;
+(function(){
+// Manual language choice: saved in a cookie that the server-side middleware reads on the root URL.
+document.querySelectorAll('[data-setlang]').forEach(function(a){
+ a.addEventListener('click',function(){
+  document.cookie='kdc-lang='+a.getAttribute('data-setlang')+'; Path=/; Max-Age=31536000; SameSite=Lax'+(location.protocol==='https:'?'; Secure':'');
+ });
+});
 
-// cards
-var cardsEl=document.getElementById('cards');
-SETS.forEach(function(set,ci){
- var c=document.createElement('article');c.className='card';c.dataset.i=0;
- var sl=document.createElement('div');sl.className='slides';
- set.forEach(function(n,i){var im=document.createElement('img');im.src='assets/work/'+n+'.jpg';im.alt='';im.decoding='async';if(i>0)im.loading='lazy';if(i===0)im.className='on';sl.appendChild(im)});
- c.appendChild(sl);
- c.insertAdjacentHTML('beforeend','<div><div class="hd"><h3></h3><span class="n" aria-hidden="true">0'+(ci+1)+'</span></div><p class="t-body"></p></div>');
- cardsEl.appendChild(c);
- var st={idx:0,visible:true,hover:false,imgs:sl.children};
+var reduce=false;try{reduce=matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+var paused=reduce;
+var pauseBtn=document.getElementById('pause');
+function syncPause(){pauseBtn.setAttribute('aria-pressed',paused);pauseBtn.setAttribute('aria-label',paused?pauseBtn.dataset.play:pauseBtn.dataset.pause)}
+pauseBtn.onclick=function(){paused=!paused;syncPause()};
+syncPause();
+
+document.querySelectorAll('.card').forEach(function(c){
+ var st={idx:0,visible:true,hover:false,imgs:c.querySelectorAll('.slides img')};
  c.addEventListener('mouseenter',function(){st.hover=true});
  c.addEventListener('mouseleave',function(){st.hover=false});
  if('IntersectionObserver' in window)new IntersectionObserver(function(es){es.forEach(function(e){st.visible=e.isIntersecting})},{threshold:.15}).observe(c);
- if(reduce)return;
+ if(reduce||st.imgs.length<2)return;
  (function tick(){
   if(!paused&&st.visible&&!st.hover&&!document.hidden){
    st.imgs[st.idx].classList.remove('on');st.idx=(st.idx+1)%st.imgs.length;st.imgs[st.idx].classList.add('on');
@@ -219,39 +208,14 @@ SETS.forEach(function(set,ci){
  })();
 });
 
-function render(){
- var t=COPY[lang];
- document.documentElement.lang=LOCALE[lang];
- document.querySelectorAll('[data-t]').forEach(function(el){el.textContent=t[el.dataset.t]});
- document.querySelectorAll('[data-t-aria]').forEach(function(el){el.setAttribute('aria-label',t[el.dataset.tAria])});
- document.querySelectorAll('.card').forEach(function(c,i){c.querySelector('h3').textContent=t.cars[i][0];c.querySelector('.t-body').textContent=t.cars[i][1]});
- document.querySelectorAll('[data-langs]').forEach(function(box){
-  box.innerHTML='';
-  ['pt','fr','en'].forEach(function(code){
-   var b=document.createElement('button');b.type='button';b.className='t-label';b.textContent=code.toUpperCase();
-   b.setAttribute('aria-pressed',code===lang);b.setAttribute('lang',code);
-   b.onclick=function(){lang=code;try{localStorage.setItem('kdc-lang',code)}catch(e){}render()};
-   box.appendChild(b);
-  });
- });
- var p=document.getElementById('pause');
- p.setAttribute('aria-label',paused?t.play:t.pause);p.setAttribute('aria-pressed',paused);
- var barTab=document.getElementById('bar').classList.contains('on')?'0':'-1';
- document.querySelectorAll('#bar a,#bar button').forEach(function(e){e.tabIndex=barTab});
-}
-document.getElementById('pause').onclick=function(){paused=!paused;render()};
 var bar=document.getElementById('bar');
+function syncBar(){var t=bar.classList.contains('on')?0:-1;bar.querySelectorAll('a,button').forEach(function(e){e.tabIndex=t})}
 addEventListener('scroll',function(){
  var on=(scrollY||0)>640;
- if(on!==bar.classList.contains('on')){bar.classList.toggle('on',on);bar.setAttribute('aria-hidden',!on);render()}
+ if(on!==bar.classList.contains('on')){bar.classList.toggle('on',on);bar.setAttribute('aria-hidden',!on);syncBar()}
 },{passive:true});
-render();
-if(!COPY[saved]){
- var applyGeo=function(c){var g=byCountry(c);if(g&&g!==lang){lang=g;render()}};
- var cached=null;try{cached=sessionStorage.getItem('kdc-country')}catch(e){}
- if(cached!==null)applyGeo(cached);
- else fetch('/api/geo',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){var c=j&&j.country||'';try{sessionStorage.setItem('kdc-country',c)}catch(e){}applyGeo(c)}).catch(function(){});
-}
+syncBar();
+})();
 </script>
 </body>
 </html>
