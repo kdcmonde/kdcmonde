@@ -85,5 +85,6 @@ a:focus-visible,button:focus-visible{outline:2px solid #4E5844;outline-offset:3p
 .lockup{margin:0;display:flex;flex-direction:column;align-items:center;gap:0;width:264px;max-width:100%;font-family:'Tenor Sans','Jost',sans-serif;font-weight:400;color:#1F1D19;text-align:center}
 .lockup img{display:block;width:100%;height:auto}
 .lockup .desc{margin-top:14px;font-size:11px;line-height:1.6;letter-spacing:.24em;text-transform:uppercase}
-.lockup .place{margin-top:14px;font-size:10px;line-height:1;letter-spacing:.3em;text-transform:uppercase;word-spacing:1em}
+.lockup .place{margin-top:14px;font-size:10px;line-height:1;letter-spacing:.3em;text-transform:uppercase}
+.lockup .place span{margin:0 .9em}
 </style>
