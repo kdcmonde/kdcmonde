@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KDC · Creative Production &amp; Living Scenography</title>
+<title>{{title}}</title>
 <meta name="description" content="{{desc}}">
 <link rel="canonical" href="{{canonical}}">
 <link rel="alternate" hreflang="pt" href="https://www.kdcmonde.com/pt/">
 <link rel="alternate" hreflang="en" href="https://www.kdcmonde.com/en/">
 <link rel="alternate" hreflang="fr" href="https://www.kdcmonde.com/fr/">
 <link rel="alternate" hreflang="x-default" href="https://www.kdcmonde.com/">
-<meta property="og:title" content="KDC · Creative Production &amp; Living Scenography">
+<meta property="og:title" content="{{title}}">
 <meta property="og:description" content="{{desc}}">
 <meta property="og:locale" content="{{ogLocale}}">
 <meta property="og:url" content="{{canonical}}">
 <meta property="og:image" content="https://www.kdcmonde.com/assets/hero.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400&family=Tenor+Sans&display=swap" rel="stylesheet">
 {{css}}
 </head>
 <body>
@@ -40,15 +40,15 @@
 <a href="#work" class="t-label link">{{navWork}}</a>
 <a href="#contact" class="t-label link">{{navContact}}</a>
 </nav></div>
-<div class="mid"><h1><img src="/assets/logo-hero.svg" alt="KDC, Creative Production &amp; Living Scenography, Paris and São Paulo" style="width:264px;max-width:100%;height:auto"></h1></div>
+<div class="mid"><h1 class="lockup"><img src="/assets/logo-mark.svg" alt="KDC" width="300" height="104"><span class="desc">{{descLine1}}<br>{{descLine2}}</span><span class="place">Paris <span aria-hidden="true">•</span> São Paulo</span></h1></div>
 {{langs}}
 </div>
 <div class="photo">
 <img src="/assets/hero.jpg" alt="{{heroAlt}}" fetchpriority="high">
 <div class="scrim" aria-hidden="true"></div>
-<div class="tag"><figure class="quote" lang="fr"><blockquote class="t-display">«&nbsp;Il y a des fleurs partout pour qui veut bien les&nbsp;voir.&nbsp;»</blockquote><figcaption class="t-label">Henri Matisse</figcaption></figure></div>
+<div class="tag"><figure class="quote" lang="{{quoteLang}}"><blockquote class="t-display">{{html_quote}}</blockquote><figcaption class="t-label">Henri Matisse</figcaption></figure></div>
 </div>
-<div class="tag-m"><figure class="quote" lang="fr"><blockquote class="t-display">«&nbsp;Il y a des fleurs partout pour qui veut bien les&nbsp;voir.&nbsp;»</blockquote><figcaption class="t-label">Henri Matisse</figcaption></figure></div>
+<div class="tag-m"><figure class="quote" lang="{{quoteLang}}"><blockquote class="t-display">{{html_quote}}</blockquote><figcaption class="t-label">Henri Matisse</figcaption></figure></div>
 </header>
 
 <section id="about" class="wrap">
@@ -90,7 +90,7 @@
 
 <footer><div class="wrap">
 <a href="#top" aria-label="KDC"><img src="/assets/logo-footer.svg" alt="KDC" style="width:96px;height:auto"></a>
-<p class="t-label">Creative Production &amp; Living Scenography · © 2026</p>
+<p class="t-label">{{descLine1}} {{descLine2}} · © 2026</p>
 </div></footer>
 
 <script>

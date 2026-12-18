@@ -43,7 +43,8 @@ def cards(t, sets, credits):
 
 
 def render(tpl, css, t, sets, credits, lang, canonical):
-    values = {k: esc(v) for k, v in t.items() if isinstance(v, str)}
+    values = {k: (v if k.startswith('html_') else esc(v)) for k, v in t.items() if isinstance(v, str)}
+    values['quoteLang'] = t['htmlLang']
     values.update(css=css, canonical=canonical, cards=cards(t, sets, credits),
                   langs=langs_nav(lang, t['langNav']), langsBar=langs_nav(lang, t['langNav']))
     page = re.sub(r'\{\{(\w+)\}\}', lambda m: values[m.group(1)], tpl)

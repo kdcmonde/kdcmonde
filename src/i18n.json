@@ -36,7 +36,11 @@
   "desc": "Independent creative studio in Paris: event production, living scenography and creative collaborations.",
   "heroAlt": "Purple flowers seen through fluted glass",
   "langNav": "Language",
-  "creditWith": "with"
+  "creditWith": "with",
+  "descLine1": "Creative Solutions",
+  "descLine2": "& Living Scenography",
+  "title": "KDC · Creative Solutions & Living Scenography",
+  "html_quote": "“There are always flowers for those who want to see&nbsp;them.”"
  },
  "pt": {
   "navAbout": "SOBRE",
@@ -75,7 +79,11 @@
   "desc": "Estúdio criativo independente em Paris: produção de eventos, cenografia viva e colaborações criativas.",
   "heroAlt": "Flores roxas vistas através de vidro canelado",
   "langNav": "Idioma",
-  "creditWith": "com"
+  "creditWith": "com",
+  "descLine1": "Soluções Criativas",
+  "descLine2": "& Cenografia Viva",
+  "title": "KDC · Soluções Criativas & Cenografia Viva",
+  "html_quote": "“Há flores por toda parte para quem quer&nbsp;vê-las.”"
  },
  "fr": {
   "navAbout": "À PROPOS",
@@ -114,7 +122,11 @@
   "desc": "Studio créatif indépendant à Paris : production d’événements, scénographie vivante et collaborations créatives.",
   "heroAlt": "Fleurs violettes vues à travers un verre cannelé",
   "langNav": "Langue",
-  "creditWith": "avec"
+  "creditWith": "avec",
+  "descLine1": "Solutions Créatives",
+  "descLine2": "& Scénographie Vivante",
+  "title": "KDC · Solutions Créatives & Scénographie Vivante",
+  "html_quote": "«&nbsp;Il y a des fleurs partout pour qui veut bien les&nbsp;voir.&nbsp;»"
  },
  "_sets": [
   [
